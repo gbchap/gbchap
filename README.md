@@ -7,7 +7,8 @@
 <p><a href="https://github.com/gbchap"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
 <p><img src="https://komarev.com/ghpvc/?username=gbchap&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/gbchap?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/gbchap?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+<img src="https://img.shields.io/github/stars/gbchap?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" />
+<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" alt="" /></p>
 </div>
 
 ## Featured projects
