@@ -1,14 +1,34 @@
 <div align="center">
-<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
-<h1>Gabriela Chapinotti</h1>
-<p><b>Software Developer & Scrum Master</b></p>
-<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Next.js%20%20%C2%B7%20Python%20%C2%B7%20C%2B%2B" alt="" /></a></p>
-<p><img src="https://img.shields.io/badge/Location-Ju%C3%ADz_de_Fora%2C_MG-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Juíz de Fora, MG" /></p>
-<p><a href="https://github.com/gbchap"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=gbchap&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/gbchap?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/gbchap?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" />
-<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" style="width: 300px; height: 300px;" alt="" /></p>
+  <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="Banner decorativo" />
+
+  <h1>Gabriela Chapinotti</h1>
+  <p><b>Software Developer &amp; Scrum Master</b></p>
+
+  <p>
+    <a href="https://github.com/gbchap">
+      <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Next.js%20%C2%B7%20Python%20%C2%B7%20C%2B%2B" alt="Next.js · Python · C++" />
+    </a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Location-Juiz_de_Fora%2C_MG-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Localização: Juiz de Fora, MG" />
+  </p>
+
+  <p>
+    <a href="https://github.com/gbchap">
+      <img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" />
+    </a>
+  </p>
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=gbchap&amp;label=Profile%20views&amp;color=7c3aed&amp;style=flat" alt="Visualizações do perfil" />
+    <img src="https://img.shields.io/github/followers/gbchap?label=Followers&amp;style=flat&amp;color=7c3aed&amp;labelColor=1e1b4b&amp;logo=github" alt="Seguidores no GitHub" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fgbchap&amp;query=%24.public_repos&amp;label=Repos&amp;style=flat&amp;color=7c3aed&amp;labelColor=1e1b4b&amp;logo=github" alt="Repositórios públicos" />
+  </p>
+
+  <p>
+    <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="300" height="300" alt="Animação decorativa" />
+  </p>
 </div>
 
 ## Featured projects
